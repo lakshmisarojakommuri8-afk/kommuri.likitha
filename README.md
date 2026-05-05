@@ -1,2 +1,0 @@
-# kommuri.likitha
-import math

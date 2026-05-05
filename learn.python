@@ -1,0 +1,11 @@
+# kommuri.likitha
+import math
+name ="Alice"
+def greet(person):
+     print("Hello,", person) 
+greet(name)
+print("name:"age)
+print("Square root of 16 :", math.sqrt(16))
+         
+        
+
